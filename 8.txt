@@ -1,0 +1,4 @@
+ssh bandit.labs.overthewire.org -p 2220 -l bandit8
+password level 8: dfwvzFQi4mU0wfNbFOe9RoWskMLg7eEc
+
+sort data.txt | uniq -u
